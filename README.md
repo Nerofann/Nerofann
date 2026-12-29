@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">My name is Fani Annu Rozi and I'm a Fullstack Developer, from Indonesia</p>
+<p align="left">My name is Fani Annur Rozi and I'm a Fullstack Developer, from Indonesia</p>
 
 ###
 
