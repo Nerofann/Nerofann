@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">✨ 2+ years of work experience <br>📚 I'm currently learning Flutter<br>🎯 Goals: Mobile Developer<br>🎲 Fun fact: Game</p>
+<p align="left">✨ 3+ years of work experience <br>📚 I'm currently learning Flutter<br>🎯 Goals: Mobile Developer<br>🎲 Fun fact: Game</p>
 
 ###
 
